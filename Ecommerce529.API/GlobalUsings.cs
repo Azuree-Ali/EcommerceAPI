@@ -1,0 +1,10 @@
+﻿global using Ecommerce529.API.Models;
+global using Ecommerce529.API.CustomeValidations;
+global using Ecommerce529.API.DataAccess;
+global using Ecommerce529.API.Utilities;
+global using Ecommerce529.API.Utilities.DbInitializer;
+global using Ecommerce529.API.DTOs.Request;
+global using Ecommerce529.API.DTOs.Response;
+global using Ecommerce529.API.Services.Interfaces;
+global using Ecommerce529.API.Services.Implementations;
+//global using Ecommerce529.Services;
